@@ -1,0 +1,303 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+/*************** HEADER ***********/
+header {
+  display: flex;
+  justify-content: space-between;
+  height: 15vh;
+  background-color: #e4dede;
+  position: sticky;
+  top: 0;
+  align-items: center;
+  padding: 0px 10px;
+  border-bottom: 2px solid rgb(247, 247, 250);
+  border-radius: 0px;
+}
+.logo {
+  background-color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 5px 10px;
+}
+ul li a:hover {
+  background-color: #111111;
+}
+.icon {
+  font-size: 30px;
+  display: none;
+}
+/* herosection */
+#herosection {
+  /* background-image: url("/image/bg.jpeg"); */
+  background:
+    linear-gradient(rgba(17, 9, 9, 0.865), rgba(5, 4, 4, 0.727)),
+    url("/image/bg.jpeg");
+  /* height: 75vh; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #090404;
+  padding: 170px 30px;
+
+  gap: 65px;
+}
+#herosection h1 {
+  font-size: 5vw;
+  color: #fff;
+  font-weight: 800;
+}
+#herosection p {
+  font-size: 3vw;
+  color: #fff;
+}
+#herosection button {
+  width: 10%;
+  border: none;
+  padding: 10px 15px;
+  background: linear-gradient(135deg, #ff6b35, #ff3cac);
+  border-radius: 12px;
+  color: #fff;
+  font-weight: 800;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+/*************** About us ***********/
+#about {
+  padding-bottom: 20px;
+  padding-top: 8%;
+}
+.aboutus {
+  display: flex;
+  gap: 50px;
+  padding: 0px 40px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+#about h1,
+#what,
+#ContactUs h1 {
+  text-align: center;
+  padding: 15px 0px;
+}
+.aboutus p {
+  font-size: 20px;
+  text-align: justify;
+}
+.aboutus article {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  border-left: 3px solid #ff3cac;
+  padding-left: 30px;
+  min-width: none;
+  flex: 1;
+}
+.aboutus button {
+  width: 50%;
+  border: none;
+  padding: 5px;
+  border-radius: 5px;
+  background: linear-gradient(135deg, #cf42a0, #6f4b5f);
+}
+/* WHAT WE DO */
+#what {
+  padding-bottom: 20px;
+  padding-top: 8%;
+  height: 100vh;
+  background: linear-gradient(to left, #ff6b35, #ff3cac);
+}
+#what figure {
+  /* border: #000 solid 1px; */
+  height: 59vh;
+  width: 30%;
+  color: #100e0a;
+  background: rgb(255, 254, 254);
+  border-radius: 10px;
+}
+#what h1,
+#testimonies h1 {
+  font-size: 3vw;
+  text-align: center;
+  color: #fcfbfb;
+  font-weight: 800;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+.course {
+  display: flex;
+  gap: 20px;
+  padding: 20px 40px;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.course b {
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #000;
+  text-align: center;
+  text-decoration: underline;
+}
+.course p {
+  font-size: 15px;
+  text-align: justify;
+  /* gap: 10px; */
+  padding: 20px 10px;
+}
+#Contact {
+  height: 100vh;
+  padding-bottom: 20px;
+  padding-top: 25%;
+}
+.information {
+  display: flex;
+  gap: 50px;
+
+  justify-content: center;
+}
+.information div {
+  border: 1px solid #000;
+  width: 30%;
+  height: 70vh;
+}
+.info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.info2 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+.form {
+  padding: 15px;
+}
+.form button {
+  border: none;
+  background: linear-gradient(135deg, #cf42a0, #6f4b5f);
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.info2 p i {
+  color: #ebaa04;
+}
+#testimonies {
+  padding-bottom: 20px;
+  padding-top: 8%;
+  height: 100vh;
+  background: linear-gradient(to left, #ff6b35, #ff3cac);
+}
+#testimonies div {
+  height: 100%;
+  width: 200%;
+  color: #100e0a;
+  padding: 5px;
+  background: rgb(255, 254, 254);
+  border-radius: 10px;
+  box-shadow: 5px 10px 10px black;
+}
+.ife {
+  display: flex;
+  gap: 20px;
+  padding: 20px 40px;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.ife p {
+  font-size: 10px;
+  text-align: start;
+  gap: 10px;
+  padding: 15px 10px;
+}
+
+.image-wrapper {
+  width: 200px;
+}
+.img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+/******** MEDIA QUERY ***********/
+@media only screen and (max-width: 700px) {
+  header a {
+    display: none;
+  }
+  .icon {
+    display: block;
+  }
+  /* what we are */
+  .aboutus {
+    display: flex;
+    flex-direction: column;
+  }
+  #about img {
+    width: 100%;
+  }
+  #about button {
+    width: 25vw;
+  }
+  /* what we are */
+  .course {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  #what {
+    height: 250vh;
+  }
+  #what figure {
+    width: 70%;
+  }
+  /********* contact me **********/
+  #contact {
+    height: 200vh;
+  }
+  .information {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .information div {
+    width: 80%;
+  }
+  #testimonies {
+    height: 250vh;
+  }
+  .ife {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .ife div {
+    max-width: 55%;
+  }
+}
